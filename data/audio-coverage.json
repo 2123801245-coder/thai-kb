@@ -1,9 +1,9 @@
 {
- "generated": "2026-11-25",
+ "generated": "2026-12-22",
  "naming": "audio/<词条ID>_<word|ex>.mp3",
  "counts": {
-  "words": 1509,
-  "wordsAudio": 1509,
+  "words": 1733,
+  "wordsAudio": 1733,
   "examples": 747,
   "examplesAudio": 747,
   "missingWords": 0,

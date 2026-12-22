@@ -9,20 +9,20 @@
    "bytes": 1636
   },
   "words.json": {
-   "sha256": "ed52e27e78ca69efdf3cd4cf082cdd5f9e56f64e93cbde33c47f0b45cb8491b8",
-   "bytes": 309341
+   "sha256": "1d01c4b8f2a1353e45b84cbc2bb63c80f11a834409154be3ddf618ebf849ebaa",
+   "bytes": 352602
   },
   "patterns.json": {
    "sha256": "399770f79087c6179bd371cdef8d31b21b04b8a4f644c2dcb44f721d48d76af2",
    "bytes": 7300
   },
   "lessons.json": {
-   "sha256": "f831fb4a71dfdc013a893cce1f028264b004be4b4e138289ecd6ff93cbe08b24",
-   "bytes": 513553
+   "sha256": "c6f839f9945017c8def17ca0da369a05774e5fadd9294e07bec5c107b6751481",
+   "bytes": 549265
   },
   "lessons.meta.json": {
-   "sha256": "67d8b73a4b8c8f08bcf455c9543ffd1abbf8f3cad131d25edb83ae0ec0532368",
-   "bytes": 18761
+   "sha256": "1d33972330b4ba03bb85310b054ee94c238eed2798e5931f0d2c80618a761450",
+   "bytes": 19386
   },
   "quizzes.json": {
    "sha256": "4f4675070ed72fb1224f7bf353938b228257bac1a2375922307525310ff8df02",
